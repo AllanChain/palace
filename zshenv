@@ -1,0 +1,14 @@
+export SSH_ASKPASS_REQUIRE=force
+export SSH_ASKPASS=/usr/bin/ksshaskpass
+export EDITOR='/usr/bin/nvim'
+export TERMINAL=konsole
+
+export GO111MODULE=on
+export GOPROXY=https://goproxy.cn
+export JULIA_PKG_SERVER=https://mirrors.tuna.tsinghua.edu.cn/julia
+export JUPYTERLAB_DIR=$HOME/.local/share/jupyter/lab
+export RUSTC_WRAPPER=sccache
+
+export GTK_USE_PORTAL=1
+export TEXMFCNF=$HOME/texmf:
+export TLDR_PAGES_SOURCE_LOCATION="https://ghproxy.com/raw.githubusercontent.com/tldr-pages/tldr/main/pages"

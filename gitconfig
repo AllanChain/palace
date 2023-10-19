@@ -1,0 +1,31 @@
+# vim: ft=gitconfig
+[pull]
+	ff = only
+[push]
+	autoSetupRemote = true
+[core]
+	autocrlf = input
+[init]
+	defaultBranch = main
+[credential]
+	helper = kwallet
+
+[user]
+	email = 36528777+AllanChain@users.noreply.github.com
+	name = Allan Chain
+
+[includeIf "gitdir:GitHub/**"]
+	path = ~/.gitconfig.d/github
+[includeIf "gitdir:Gits/**"]
+	path = ~/.gitconfig.d/github
+[includeIf "gitdir:GitLab/**"]
+	path = ~/.gitconfig.d/gitlab
+[includeIf "gitdir:Gitee/**"]
+	path = ~/.gitconfig.d/gitee
+[includeIf "gitdir:Gitea/**"]
+	path = ~/.gitconfig.d/gitea
+
+[url "https://ghproxy.com/github.com/"]
+	insteadOf = https://github.com/
+[url "git@github.com:"]
+	insteadOf = gh:

@@ -1,0 +1,53 @@
+export ZSH="$HOME/.oh-my-zsh"
+if [[ -d $ZSH ]]
+  ZSH_THEME="powerlevel10k/powerlevel10k"
+  DISABLE_AUTO_UPDATE="true"
+  plugins=(git zsh-syntax-highlighting)
+  source $ZSH/oh-my-zsh.sh
+fi
+
+if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
+  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
+fi
+[[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+if [[ -x /usr/bin/pyenv ]]
+  eval "$(pyenv init -)"
+  export PYENV_ROOT="$HOME/.pyenv"
+  export PATH=$PYENV_ROOT/bin:$PATH
+fi
+if [[ -x /usr/bin/thefuck ]]
+  eval "$(thefuck --alias)"
+fi
+if [[ -x /usr/bin/zoxide ]]
+  eval "$(zoxide init zsh)"
+fi
+if [[ -x /usr/bin/direnv ]]
+  eval "$(direnv hook zsh)"
+fi
+if [[ -x /usr/bin/rtx ]]
+  eval "$(rtx activate zsh)"
+fi
+if [[ -x /usr/bin/atuin]]
+  eval "$(atuin init zsh --disable-up-arrow)"
+fi
+
+if [[ -x /usr/bin/trash ]]
+  alias rm='echo "!!! THIS IS RM !!!"; false'
+  alias rmt=trash
+fi
+if [[ -x /usr/bin/bat ]]
+  alias bat='bat -p'
+fi
+if [[ -x /usr/bin/eza ]]
+  alias l='eza -albgh --icons'
+  alias ll='eza -lbgh --icons'
+  alias ls=eza
+  alias la='ls -a'
+fi
+if [[ -d $HOME/go/bin ]]
+  export PATH="$HOME/go/bin:$PATH"
+fi
+
+function gi() { curl -sLw "\n" https://www.toptal.com/developers/gitignore/api/$@ ;}
+
