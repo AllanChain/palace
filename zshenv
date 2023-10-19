@@ -1,5 +1,11 @@
+# https://wiki.archlinux.org/title/Fcitx5
+export GTK_IM_MODULE=fcitx
+export QT_IM_MODULE=fcitx
+export XMODIFIERS=@im=fcitx
+
 export SSH_ASKPASS_REQUIRE=force
 export SSH_ASKPASS=/usr/bin/ksshaskpass
+
 export EDITOR='/usr/bin/nvim'
 export TERMINAL=konsole
 
