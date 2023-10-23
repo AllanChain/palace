@@ -51,3 +51,6 @@ fi
 
 function gi() { curl -sLw "\n" https://www.toptal.com/developers/gitignore/api/$@ ;}
 
+if [[ -z $(ssh-add -L) ]]; then
+  ssh-add -q ~/.ssh/id_ed25519 < /dev/null
+fi
