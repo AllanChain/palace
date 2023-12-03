@@ -12,7 +12,6 @@ export TERMINAL=konsole
 export GO111MODULE=on
 export GOPROXY=https://goproxy.cn
 export JULIA_PKG_SERVER=https://mirrors.tuna.tsinghua.edu.cn/julia
-export JUPYTERLAB_DIR=$HOME/.local/share/jupyter/lab
 export RUSTC_WRAPPER=sccache
 
 export MOZ_USE_XINPUT2=1
