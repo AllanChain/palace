@@ -20,4 +20,4 @@ export MOZ_ENABLE_WAYLAND=1
 export GTK_USE_PORTAL=1
 
 export TEXMFCNF=$HOME/texmf:
-export TLDR_PAGES_SOURCE_LOCATION="https://ghproxy.com/raw.githubusercontent.com/tldr-pages/tldr/main/pages"
+export TLDR_PAGES_SOURCE_LOCATION="https://mirror.ghproxy.com/raw.githubusercontent.com/tldr-pages/tldr/main/pages"
