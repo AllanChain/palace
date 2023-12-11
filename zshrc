@@ -40,8 +40,8 @@ if [[ -x /usr/bin/bat ]]; then
   alias bat='bat -p'
 fi
 if [[ -x /usr/bin/eza ]]; then
-  alias l='eza -albgh --icons'
-  alias ll='eza -lbgh --icons'
+  alias l='eza -albgh --icons=always'
+  alias ll='eza -lbgh --icons=always'
   alias ls=eza
   alias la='ls -a'
 fi
