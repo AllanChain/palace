@@ -17,6 +17,9 @@ if status is-interactive
     if test -x /usr/bin/git
         source (dirname (status -f))/git-cmd.fish
     end
+    if test -f ~/.asdf/asdf.fish
+        source ~/.asdf/asdf.fish
+    end
     function ...
         ../..
     end
