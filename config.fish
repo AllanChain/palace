@@ -14,6 +14,9 @@ if status is-interactive
         abbr -a ls eza
         abbr -a la 'ls -a'
     end
+    if test -x /usr/bin/neovide
+        abbr -a nvid neovide
+    end
     if test -x /usr/bin/git
         source (dirname (status -f))/git-cmd.fish
     end
