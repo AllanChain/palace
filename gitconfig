@@ -7,8 +7,6 @@
 	autocrlf = input
 [init]
 	defaultBranch = main
-[credential]
-	helper = kwallet
 
 [user]
 	email = 36528777+AllanChain@users.noreply.github.com
