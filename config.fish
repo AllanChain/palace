@@ -1,9 +1,14 @@
 if status is-interactive
+    abbr :qa exit
+    abbr ZZ exit
     if test -x /usr/bin/zoxide
         zoxide init fish | source
     end
     if test -x /usr/bin/direnv
         direnv hook fish | source
+    end
+    if test -x /usr/bin/mise
+        mise activate fish | source
     end
     if test -x /usr/bin/pyenv
         pyenv init - | source
@@ -22,9 +27,6 @@ if status is-interactive
     end
     if test -x /usr/bin/git
         source (dirname (status -f))/git-cmd.fish
-    end
-    if test -f ~/.asdf/asdf.fish
-        source ~/.asdf/asdf.fish
     end
     function ...
         ../..
