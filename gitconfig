@@ -24,7 +24,7 @@
 [includeIf "gitdir:Gitea/**"]
 	path = ~/.gitconfig.d/gitea
 
-[url "https://mirror.ghproxy.com/github.com/"]
+[url "https://ghfast.top/github.com/"]
 	insteadOf = https://github.com/
 [url "git@github.com:"]
 	insteadOf = gh:
